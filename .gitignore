@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+backend/dist/
+backend/build/
+backend/__pycache__/
+backend/musicdl/__pycache__/
+backend/music_downloads/
+backend/music_store/
+logs/
+data/
+music_store/
+music_downloads/
+musicdl_outputs/
+*.pyc
+.env
